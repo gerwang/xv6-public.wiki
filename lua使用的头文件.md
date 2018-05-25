@@ -1,0 +1,32 @@
+这里是lua用到的所有的头文件
+在我的linux下，条件
+```
+#include <assert.h>
+#include <ctype.h>
+#include <errno.h>
+#include <float.h>
+#include <limits.h>
+#include <locale.h>
+#include <math.h>
+#include <setjmp.h>
+#include <signal.h>
+#include <stdarg.h>
+#include <stddef.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+```
+我是通过`cat *.c *.h | grep "#include <" | sort | uniq`得到这些头文件的。
+其中以下头文件因为条件编译的原因实际上没有被引用
+```
+#include <dlfcn.h>
+#include <io.h>
+#include <readline/history.h>
+#include <readline/readline.h>
+#include <sys/types.h>
+#include <sys/wait.h>
+#include <unistd.h>
+#include <windows.h>
+```

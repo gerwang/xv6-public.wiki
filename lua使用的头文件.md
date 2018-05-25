@@ -1,6 +1,6 @@
 这里是lua用到的所有的头文件
 在我的linux下，条件
-```
+```cpp
 #include <assert.h>
 #include <ctype.h>
 #include <errno.h>
@@ -20,7 +20,7 @@
 ```
 我是通过`cat *.c *.h | grep "#include <" | sort | uniq`得到这些头文件的。
 其中以下头文件因为条件编译的原因实际上没有被引用
-```
+```cpp
 #include <dlfcn.h>
 #include <io.h>
 #include <readline/history.h>
